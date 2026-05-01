@@ -17,6 +17,6 @@ outputs/
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Environment variables (if you ever add them)
+# Environment variables
 .env
 .idea/
