@@ -73,7 +73,7 @@ Each player is scored within their position group and season using normalised (0
 
 ## Data
 
-The dataset is sourced from FBref and covers outfield player statistics from the Premier League, La Liga, Bundesliga, Ligue 1, and Serie A between the 2017–18 and 2024–25 seasons.
+The dataset is sourced from Kaggle and covers outfield player statistics from the Premier League, La Liga, Bundesliga, Ligue 1, and Serie A between the 2017–18 and 2024–25 seasons.
 
 The raw CSV is not tracked in this repo due to file size. To run the notebooks you'll need to download the data and place it at:
 
