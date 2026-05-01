@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Data files (large, don’t track)
+data/raw/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Outputs (plots, generated files)
+outputs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables (if you ever add them)
+.env
+.idea/
