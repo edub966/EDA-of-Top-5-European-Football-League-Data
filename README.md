@@ -8,7 +8,7 @@ An exploratory data analysis and player performance scoring system built on outf
 
 ## What this project does
 
-- Loads and cleans FBref-sourced player statistics across 7 seasons and 5 leagues
+- Loads and cleans Kaggle-sourced player statistics across 7 seasons and 5 leagues
 - Maps players into position groups (FW, MF, DF, GK) and computes four component scores per player: attacking, progression, defensive, and pressing
 - Combines component scores into a single **power score** using position-specific weightings
 - Aggregates individual scores to the team level for squad-wide analysis
