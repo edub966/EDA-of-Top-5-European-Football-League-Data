@@ -1,17 +1,17 @@
 # EDA of Top 5 European Football League Data
 
-An exploratory data analysis and player performance scoring system built on outfield player statistics from the top 5 European football leagues (Premier League, La Liga, Bundesliga, Ligue 1, Serie A) across 7 seasons (2017–2024).
+An exploratory data analysis and player performance scoring system built on outfield player statistics from the top 5 European football leagues (Premier League, La Liga, Bundesliga, Ligue 1, Serie A) across 8 seasons (2017–18 through 2024–25).
 
-> **Work in progress.** The power score model is functional but the weighting system is still being iterated on. Team analysis and GK scoring are on the backburner.
+> **Work in progress.** The power score model is functional but the weights are still being iterated on. A basic team-level aggregation is implemented (`team_stats.csv`, plot 4); deeper team analysis and goalkeeper scoring are not yet built.
 
 ---
 
 ## What this project does
 
-- Loads and cleans Kaggle-sourced player statistics across 7 seasons and 5 leagues
-- Maps players into position groups (FW, MF, DF, GK) and computes four component scores per player: attacking, progression, defensive, and pressing
+- Loads and cleans Kaggle-sourced player statistics across 8 seasons and 5 leagues
+- Maps players into position groups (FW, MF, DF, GK) and computes four component scores for outfield players: attacking, progression, defensive, and pressing (goalkeepers are grouped but not scored)
 - Combines component scores into a single **power score** using position-specific weightings
-- Aggregates individual scores to the team level for squad-wide analysis
+- Aggregates individual scores to the team level (average power score, squad size and depth per team-season; 780 team-seasons in `team_stats.csv`)
 - Produces four visualisations covering player rankings, score distributions, and team strength by league
 
 ---
